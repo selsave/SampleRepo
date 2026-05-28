@@ -1,0 +1,14 @@
+* 29ce626 (HEAD -> main, origin/main, origin/feature/project-structure, origin/HEAD, feature/project-structure) Initial commit
+"\n===== REPOSITORY STRUCTURE =====\n" 
+Folder PATH listing for volume US-H8X46H4
+Volume serial number is 00000054 740C:E8DE
+C:.
+|   .gitignore
+|   README.md
+|   sakthivel_sellappan_git_activity.txt
+|   
++---data
++---docs
++---notebooks
++---src
+\---tests
